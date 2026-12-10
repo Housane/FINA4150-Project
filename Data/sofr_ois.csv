@@ -1,0 +1,3 @@
+﻿Quote date,Currency,Benchmark,Tenor,Rate type,Rate,Source
+2026-12-09,USD,SOFR_OIS,1M,par_swap,0.0419,BlueGamma
+2026-12-09,USD,SOFR_OIS,3M,par_swap,0.0429,BlueGamma
